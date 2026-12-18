@@ -1,0 +1,151 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 4 0 R /F2 5 0 R /F3 6 0 R /F4 7 0 R >> >> /Contents 8 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+8 0 obj
+<< /Length 4969 >>
+stream
+0.118 0.227 0.541 rg
+0.00 836.89 595.28 5.00 re f
+0.059 0.078 0.098 rg
+BT /F1 26.0 Tf 44.00 795.89 Td (Kaiser Jumaa) Tj ET
+0.263 0.298 0.349 rg
+BT /F2 9.5 Tf 451.24 805.89 Td (Braine-l'Alleud, Belgium) Tj ET
+0.118 0.227 0.541 rg
+BT /F4 9.0 Tf 443.28 792.89 Td (qisarjumaa@gmail.com) Tj ET
+0.118 0.227 0.541 rg
+BT /F4 9.5 Tf 44.00 778.89 Td (Applied Computer Science \(BCS\) - UCLL Leuven) Tj ET
+0.957 0.961 0.969 rg
+0.843 0.863 0.890 RG
+0.60 w
+44.00 742.89 507.28 26.00 re B
+0.059 0.078 0.098 rg
+BT /F3 8.8 Tf 54.00 752.89 Td (Stack: Rust, Python, Java, SQL) Tj ET
+0.263 0.298 0.349 rg
+BT /F2 8.8 Tf 239.00 752.89 Td (Languages: English & Arabic \(Fluent\)) Tj ET
+0.408 0.451 0.522 rg
+BT /F2 8.5 Tf 408.68 752.89 Td (Open to internships & junior roles) Tj ET
+0.118 0.227 0.541 rg
+BT /F3 10.5 Tf 44.00 720.89 Td (PROFILE) Tj ET
+0.843 0.863 0.890 RG
+0.80 w 44.00 715.89 m 551.28 715.89 l S
+0.263 0.298 0.349 rg
+BT /F2 9.6 Tf 44.00 700.89 Td (Applied Computer Science \(BCS\) student at UCLL in Leuven, based in Braine-l'Alleud, Belgium. Focused on practical) Tj ET
+0.263 0.298 0.349 rg
+BT /F2 9.6 Tf 44.00 687.39 Td (software engineering across Rust, Python, Java, and SQL, with hands-on experience in independent development,) Tj ET
+0.263 0.298 0.349 rg
+BT /F2 9.6 Tf 44.00 673.89 Td (technical troubleshooting, and competitive team projects.) Tj ET
+0.118 0.227 0.541 rg
+BT /F3 10.5 Tf 44.00 650.39 Td (CURRENT PROJECT) Tj ET
+0.843 0.863 0.890 RG
+0.80 w 44.00 645.39 m 551.28 645.39 l S
+0.957 0.961 0.969 rg
+0.843 0.863 0.890 RG
+0.60 w
+44.00 572.39 507.28 68.00 re B
+0.059 0.078 0.098 rg
+BT /F1 14.0 Tf 56.00 626.39 Td (Voslund) Tj ET
+0.263 0.298 0.349 rg
+BT /F3 9.5 Tf 118.00 627.39 Td (Minecraft Launcher for Mods) Tj ET
+0.706 0.325 0.035 rg
+BT /F4 8.5 Tf 401.58 627.39 Td (Ongoing production  |  Rust) Tj ET
+0.263 0.298 0.349 rg
+BT /F2 9.4 Tf 56.00 608.39 Td (An independent Minecraft launcher for mods written entirely in Rust. Currently in active development with a focus) Tj ET
+0.263 0.298 0.349 rg
+BT /F2 9.4 Tf 56.00 595.39 Td (on fast, lightweight, native mod management.) Tj ET
+0.118 0.227 0.541 rg
+BT /F3 10.5 Tf 44.00 554.39 Td (EDUCATION) Tj ET
+0.843 0.863 0.890 RG
+0.80 w 44.00 549.39 m 551.28 549.39 l S
+0.059 0.078 0.098 rg
+BT /F3 10.5 Tf 44.00 534.39 Td (Bachelor in Applied Computer Science \(BCS\)) Tj ET
+0.118 0.227 0.541 rg
+BT /F4 9.0 Tf 513.48 534.39 Td (Current) Tj ET
+0.263 0.298 0.349 rg
+BT /F2 9.5 Tf 44.00 520.89 Td (UCLL University of Applied Sciences - Leuven, Belgium) Tj ET
+0.408 0.451 0.522 rg
+BT /F2 9.2 Tf 44.00 507.89 Td (Coursework focused on software development \(Python, Java\), relational databases \(SQL\), and computer systems.) Tj ET
+0.118 0.227 0.541 rg
+BT /F3 10.5 Tf 44.00 485.39 Td (SKILLS) Tj ET
+0.843 0.863 0.890 RG
+0.80 w 44.00 480.39 m 551.28 480.39 l S
+0.059 0.078 0.098 rg
+BT /F3 9.4 Tf 44.00 465.39 Td (Programming) Tj ET
+0.263 0.298 0.349 rg
+BT /F2 9.4 Tf 146.00 465.39 Td (Rust \(Voslund\), Python \(UCLL\), Java \(UCLL\), SQL \(UCLL\)) Tj ET
+0.059 0.078 0.098 rg
+BT /F3 9.4 Tf 44.00 447.39 Td (Technical) Tj ET
+0.263 0.298 0.349 rg
+BT /F2 9.4 Tf 146.00 447.39 Td (Computer systems, hands-on troubleshooting, debugging, analytical problem-solving) Tj ET
+0.059 0.078 0.098 rg
+BT /F3 9.4 Tf 44.00 429.39 Td (Public Speaking) Tj ET
+0.263 0.298 0.349 rg
+BT /F2 9.4 Tf 146.00 429.39 Td (Presented at schools, TV, and radio; team communication background including UAE Fujairah) Tj ET
+0.263 0.298 0.349 rg
+BT /F2 9.4 Tf 146.00 416.39 Td (Racing Team) Tj ET
+0.059 0.078 0.098 rg
+BT /F3 9.4 Tf 44.00 398.39 Td (Languages) Tj ET
+0.263 0.298 0.349 rg
+BT /F2 9.4 Tf 146.00 398.39 Td (English \(Fluent, written & spoken\), Arabic \(Fluent, written & spoken\)) Tj ET
+0.118 0.227 0.541 rg
+BT /F3 10.5 Tf 44.00 372.39 Td (COMPETITIONS & ACHIEVEMENTS) Tj ET
+0.843 0.863 0.890 RG
+0.80 w 44.00 367.39 m 551.28 367.39 l S
+0.059 0.078 0.098 rg
+BT /F3 10.0 Tf 44.00 352.39 Td (Innovation Camp - Team Greenpoints) Tj ET
+0.118 0.227 0.541 rg
+BT /F4 8.8 Tf 503.76 352.39 Td (1st Place) Tj ET
+0.263 0.298 0.349 rg
+BT /F2 9.3 Tf 44.00 338.89 Td (Co-developed the winning project concept and placed 1st overall. Represented the team as a public speaker across school) Tj ET
+0.263 0.298 0.349 rg
+BT /F2 9.3 Tf 44.00 325.89 Td (events, television, and radio.) Tj ET
+0.059 0.078 0.098 rg
+BT /F3 10.0 Tf 44.00 304.89 Td (INJAZ 2023 & Hackathon 2020) Tj ET
+0.118 0.227 0.541 rg
+BT /F4 8.8 Tf 493.20 304.89 Td (2020 & 2023) Tj ET
+0.263 0.298 0.349 rg
+BT /F2 9.3 Tf 44.00 291.39 Td (Collaborated in small teams to scope technical and business challenges, prototype workable solutions under strict) Tj ET
+0.263 0.298 0.349 rg
+BT /F2 9.3 Tf 44.00 278.39 Td (deadlines, and deliver clear pitches.) Tj ET
+0.843 0.863 0.890 RG
+0.60 w 44.00 42.00 m 551.28 42.00 l S
+0.408 0.451 0.522 rg
+BT /F2 8.2 Tf 44.00 28.00 Td (Kaiser Jumaa  |  Braine-l'Alleud & Leuven, Belgium) Tj ET
+0.408 0.451 0.522 rg
+BT /F4 8.2 Tf 452.88 28.00 Td (qisarjumaa@gmail.com) Tj ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000277 00000 n 
+0000000349 00000 n 
+0000000419 00000 n 
+0000000494 00000 n 
+0000000562 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+5583
+%%EOF
